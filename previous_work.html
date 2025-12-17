@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Красива веб-сторінка</title>
+    <style>
+        /* Основные стили */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #2c3e50;
+        }
+
+        /* Контейнер для контента */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Заголовки */
+        h1, h2, h3 {
+            color: #34495e;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            color: #1abc9c;
+        }
+
+        h2 {
+            border-bottom: 2px solid #1abc9c;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #16a085;
+        }
+
+        /* Абзацы */
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        /* Форматирование текста */
+        strong {
+            color: #27ae60;
+        }
+
+        em {
+            color: #e74c3c;
+        }
+
+        .highlight {
+            background-color: #f1c40f;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+
+        /* Списки */
+        ul {
+            margin-left: 20px;
+        }
+
+        /* Изображения */
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        figure {
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        figcaption {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+
+        /* Ссылки */
+        a {
+            color: #2980b9;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #1abc9c;
+            text-decoration: underline;
+        }
+
+        /* Карточки для разделов */
+        .card {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Вступ до веб-розробки</h1>
+
+    <div class="card">
+        <h2 id="html-section">Мова розмітки HTML</h2>
+        <p>
+            HTML (HyperText Markup Language) використовується для структурування веб-сторінок.
+            Він дозволяє створювати <strong>заголовки</strong>, <em>абзаци</em>, <strong>списки</strong> та таблиці.
+        </p>
+        <h3>Списки в HTML</h3>
+        <ul>
+            <li>Маркірований список</li>
+            <li>Нумерований список</li>
+            <li>Вкладені списки</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2 id="images-section">Зображення в HTML</h2>
+        <p>
+            Зображення можна вставляти різними способами. Наприклад, просте вставлення:
+        </p>
+        <img src="images/example1.jpg" alt="Просте зображення">
+        <p>Або з підписом за допомогою <code>&lt;figure&gt;</code>:</p>
+        <figure>
+            <img src="images/example2.jpg" alt="Зображення з підписом">
+            <figcaption>Рисунок 1: Приклад використання тега &lt;figure&gt; з підписом</figcaption>
+        </figure>
+    </div>
+
+    <div class="card">
+        <h2 id="links-section">Посилання</h2>
+        <p>
+            Посилання можуть вести на інші частини цього документа, наприклад, 
+            до <a href="#html-section">розділу про HTML</a> або на зовнішні ресурси, 
+            наприклад, <a href="https://www.w3schools.com" target="_blank">W3Schools</a>.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Форматування тексту</h2>
+        <p>
+            Ви можете виділяти текст за допомогою <strong>жирного</strong>, <em>курсивного</em>, 
+            або <span class="highlight">підсвіченого</span>. Це допомагає виділити важливу інформацію.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Висновок</h2>
+        <p>
+            Використання заголовків, форматування тексту, вставки зображень та посилань робить веб-сторінку структурованою, привабливою та зручною для користувачів.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

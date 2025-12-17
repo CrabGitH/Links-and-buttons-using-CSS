@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #e0eafc, #cfdef3);
+    color: #333;
+}
+
+header {
+    background: linear-gradient(to right, #4CAF50, #2e7d32);
+    color: white;
+    padding: 25px 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+nav {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.4s;
+}
+
+.btn i {
+    font-size: 18px;
+}
+
+/* Градієнтні кнопки */
+.btn-blue {
+    background: linear-gradient(45deg, #2196F3, #0b7dda);
+}
+
+.btn-blue:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(33,150,243,0.5);
+}
+
+.btn-orange {
+    background: linear-gradient(45deg, #FF9800, #e68a00);
+}
+
+.btn-orange:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(255,152,0,0.5);
+}
+
+.btn-purple {
+    background: linear-gradient(45deg, #9C27B0, #7b1fa2);
+}
+
+.btn-purple:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(156,39,176,0.5);
+}
+
+.btn-red {
+    background: linear-gradient(45deg, #f44336, #da190b);
+}
+
+.btn-red:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(244,67,54,0.5);
+}
+
+/* Секції-карточки */
+main {
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1, h2 {
+    margin: 0 0 15px 0;
+}
+
+.link-inline {
+    color: #2196F3;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+.link-inline:hover {
+    color: #0b7dda;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}

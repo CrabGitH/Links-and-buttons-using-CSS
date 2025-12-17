@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Красивий документ з кнопками</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Підключаємо іконки Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Красивий документ з кнопками та посиланнями</h1>
+        <nav>
+            <button class="btn btn-blue" onclick="scrollToSection('section1')">
+                <i class="fas fa-arrow-down"></i> До Розділу 1
+            </button>
+
+            <a href="#section2" class="btn btn-orange">
+                <i class="fas fa-book"></i> До Розділу 2
+            </a>
+
+            <a href="previous_work.html" class="btn btn-purple">
+                <i class="fas fa-folder-open"></i> Попередня робота
+            </a>
+
+            <button class="btn btn-red" onclick="showAlert()">
+                <i class="fas fa-bolt"></i> Запустити JS
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="section1" class="card">
+            <h2>Розділ 1</h2>
+            <p>
+                Великий обсяг тексту для першого розділу. Можна додати багато абзаців,
+                щоб створити відчуття реального документа.
+            </p>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+            </p>
+        </section>
+
+        <section id="section2" class="card">
+            <h2>Розділ 2</h2>
+            <p>
+                Другий розділ теж містить великий обсяг тексту. 
+                Тут можна робити посилання на інші документи та ресурси.
+            </p>
+            <p>
+                <a href="#section1" class="link-inline">Повернутися до Розділу 1</a>
+            </p>
+        </section>
+
+        <section id="section3" class="card">
+            <h2>Розділ 3</h2>
+            <p>
+                Можна вставити ще більше тексту та використовувати кнопки для переходу.
+            </p>
+            <p>
+                Переглянути <a href="previous_work.html" class="link-inline">ту саму попередню роботу</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Красивий документ з кнопками</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
